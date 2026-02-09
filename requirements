@@ -1,0 +1,6 @@
+kivy
+scikit-learn
+joblib
+matplotlib
+numpy
+opencv-python-headless
